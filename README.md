@@ -1,5 +1,5 @@
 <p align="center">
 
-println("hello world")
+print("hello world")
 
 </p>
